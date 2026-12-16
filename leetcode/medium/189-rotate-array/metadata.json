@@ -1,0 +1,24 @@
+{
+  "title": "Rotate Array",
+  "titleSlug": "rotate-array",
+  "frontendQuestionId": "189",
+  "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Math",
+    "Two Pointers"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-16T16:28:45.646Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-16T16:28:47.459Z"
+}
