@@ -1,0 +1,23 @@
+      }
+
+            if((hasLeft && leftDiff == d) && (hasRight && rightDiff == d)){
+                ans = max(ans, prefix[i-1] + suffix[i+1] + 1); 
+            }
+            else if(hasLeft && leftDiff == d){
+                ans = max(ans, prefix[i-1] + 2);
+            }
+            else if(hasRight && rightDiff == d){
+                ans = max(ans, suffix[i+1] + 2);
+            }
+            else{
+                ans = max(ans, prefix[i-1] + 1);
+                ans = max(ans, suffix[i+1] + 1);
+            }
+        }
+        // for i = 0
+        ans = max(ans, 1 + suffix[1]);
+        // for i = n-1
+        ans = max(ans, 1 + prefix[n-2]);
+        return ans;
+    }
+};

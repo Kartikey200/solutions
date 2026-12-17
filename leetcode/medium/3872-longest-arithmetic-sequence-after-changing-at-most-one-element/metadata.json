@@ -1,0 +1,23 @@
+{
+  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+  "titleSlug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+  "frontendQuestionId": "3872",
+  "leetcodeUrl": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Enumeration"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-17T11:19:47.502Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-17T11:19:53.393Z"
+}
