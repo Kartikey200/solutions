@@ -1,0 +1,23 @@
+{
+  "title": "Bulb Switcher",
+  "titleSlug": "bulb-switcher",
+  "frontendQuestionId": "319",
+  "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher/",
+  "difficulty": "Medium",
+  "topics": [
+    "Math",
+    "Brainteaser"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-24T06:12:24.626Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-24T06:12:27.547Z"
+}
